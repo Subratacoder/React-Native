@@ -1,14 +1,16 @@
-import H1 from "./H1"
-// import H5 from "./H5"
-// import H5 from "./H5"
+import {useState} from 'react';
 function App() {
+    const[count, setCount] = useState(0)
+
     return(
         <div>
-            <H1 title="Heading-1"/>
-            <H1 title= "Heading-2"/>
-            <H1 desc= "This is description"/>
+            <h1>{count}</h1>
+            <button onClick={()=>setCount(count + 1)}>➕</button>
+            <button onClick={()=>setCount(count - 1)}>➖</button>
+            
         </div>
-    )
+
+    );
 }
 
-export default App
+export default App;
